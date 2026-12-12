@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `358ef8402687423723ae2b82e9aa22c58561f15c`.
-- Build archive SHA-256: `11a19d7f19dccfcf5f76fc61a5bcbc4238824735d5e7873fc40a06c5a4b7109a`.
+- Source revision: `557f540e416c255f664baa8f061149d015021a13`.
+- Build archive SHA-256: `adf20aa0703871f91cff97740109907f436dc2c5ae1daf36728f55770f89e3eb`.
 - The 8 distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build adds a People lead who hires, trains and schedules staff for all departments. Real-device play and long-term balance remain unverified.
+- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build adds office space, rent, workstations and a facilities lead. Real-device play and long-term balance remain unverified.
