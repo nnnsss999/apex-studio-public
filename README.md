@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `750d4eaa56f2fc4fa6aa542108cce8a075f6924f`.
-- Build archive SHA-256: `0ddbe814360c2d0721a2e4b0532cdca22c89bf77c3da5c0b011c802615b18f70`.
+- Source revision: `20a2eea42468ba2da7dab9b925f1a246440a4272`.
+- Build archive SHA-256: `0820897ba16ce45a5ef57dc8230bcd9dd6e2e58bf196f9ae6bfbe48272969176`.
 - The eight distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build adds optional career ambitions, calendar story chapters, a personal milestone journal and shared research-slot enforcement. Real-device play and long-term balance remain unverified.
+- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build adds hireable managers and named staff, personal skills that unlock company founding, separate product editions, and a full game date on mobile. Real-device play and long-term balance remain unverified.
