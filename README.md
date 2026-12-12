@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `557f540e416c255f664baa8f061149d015021a13`.
-- Build archive SHA-256: `adf20aa0703871f91cff97740109907f436dc2c5ae1daf36728f55770f89e3eb`.
+- Source revision: `56832e92a408a4e9d2ae53e11b8f4ce07559ce0d`.
+- Build archive SHA-256: `3d39e08fe7f58f4b308c682205b875e6f04001ffc8235cf3eba04ff42c4297f2`.
 - The 8 distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build adds office space, rent, workstations and a facilities lead. Real-device play and long-term balance remain unverified.
+- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build shows the awareness of each product in place of the Promote button while auto promote is on. Real-device play and long-term balance remain unverified.
