@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `a715e68f9a17ce4f11e34dfc191304a1df50da84`.
-- Build archive SHA-256: `5e996a287a8ec996330aab6847865ad445992f50a5c2f9a582843b0a29e90c3e`.
+- Source revision: `750d4eaa56f2fc4fa6aa542108cce8a075f6924f`.
+- Build archive SHA-256: `0ddbe814360c2d0721a2e4b0532cdca22c89bf77c3da5c0b011c802615b18f70`.
 - The eight distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. Real-device play and long-term balance remain unverified.
+- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The latest build adds optional career ambitions, calendar story chapters, a personal milestone journal and shared research-slot enforcement. Real-device play and long-term balance remain unverified.
