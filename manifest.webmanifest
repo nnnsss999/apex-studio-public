@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Epoch.dev — Rewrite Tech History",
+  "short_name": "Epoch.dev",
+  "description": "Mobile-first tech industry strategy simulation starting in 1993.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
