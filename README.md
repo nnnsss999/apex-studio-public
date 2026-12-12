@@ -6,7 +6,7 @@ A mobile-first technology industry strategy game. Begin in January 1993 as a gra
 
 Enable GitHub Pages from the `main` branch and `/ (root)`, then open https://nnnsss999.github.io/apex-studio-public/. The files can also be served from another static HTTP host.
 
-No account, backend or API key is required. Use a modern browser that supports IndexedDB. Saves are local to the browser and site; use one tab. The game is not an offline release.
+No account, backend or API key is required. Use a modern browser that supports IndexedDB. Saves are local to the browser and site; use one tab. Reload resumes paused from the last completed save. If a save write fails, keep the tab open until the warning clears. If a save cannot be read, reload to retry or explicitly confirm deletion. The game is not an offline release.
 
 ## Public playtest
 
@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `30a0e3adf41f0fd6755c78159d946188e2702c75`.
-- Build archive SHA-256: `3107a757e09c0b536efd81d8e33d477c91e235698142d696eb0c19d048c1bf12`.
+- Source revision: `a715e68f9a17ce4f11e34dfc191304a1df50da84`.
+- Build archive SHA-256: `5e996a287a8ec996330aab6847865ad445992f50a5c2f9a582843b0a29e90c3e`.
 - The eight distributed game files match the tested archive exactly.
 - The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. Real-device play and long-term balance remain unverified.
