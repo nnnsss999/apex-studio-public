@@ -18,6 +18,6 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `4d41dae84da930a7276c9aa96fe543e846d20352`.
+- Source revision: `cccd6d08ab64244b570b2a51574f4a6fd7332885`.
 - The 8 distributed game files come from a local build of this revision.
-- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Product cards show the project size, and the separate version option is removed. Real-device play and long-term balance remain unverified.
+- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Product cards are shorter, and the Promote button uses the recommended budget. Real-device play and long-term balance remain unverified.
