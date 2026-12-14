@@ -18,7 +18,6 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `3250d5143013cf1193c000332f36d434be95fa5d`.
-- Build archive SHA-256: `eeb14529af6c497c00f08ee9d0cf48f52fc8fec34327b4ebbc3f7b9e23f43f1b`.
-- The 8 distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The player can start a large project with only its price in cash. A warning shows when cash can run out. Real-device play and long-term balance remain unverified.
+- Source revision: `4d41dae84da930a7276c9aa96fe543e846d20352`.
+- The 8 distributed game files come from a local build of this revision.
+- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Product cards show the project size, and the separate version option is removed. Real-device play and long-term balance remain unverified.
