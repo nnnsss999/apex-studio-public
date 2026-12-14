@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `314fb03d3f76f831f218227edb2595ad2d7926ef`.
-- Build archive SHA-256: `592b7c42fef297f7d62cc2b61df9547b18c05f6111c2214e454f9dcf048ee9e1`.
+- Source revision: `f891f65d6a6ec4c7b19ac77f5ef555c67ec6f95c`.
+- Build archive SHA-256: `e098f9c689d28f5082bc07ead225f941d547a56ea0f8b9807e20d898db1bd79d`.
 - The 8 distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. Each separate product counts its own versions, and the product card is shorter. Real-device play and long-term balance remain unverified.
+- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. Managers split delegated engineers between the roles, and each version has its own internal id. Real-device play and long-term balance remain unverified.
