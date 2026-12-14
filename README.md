@@ -18,7 +18,7 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `f366ca3d8a1d9224c079d270dbfb761d11c3439c`.
-- Build archive SHA-256: `440cd53ce49391ab8beacb2f34255bb898cf7fa2a7d07a2a0bdbbfe4fae55997`.
+- Source revision: `70c118f24e9adcf63762f133e500a455dffa6032`.
+- Build archive SHA-256: `68dd81d58133e7c35c21935beae3c2f401e4b2eb5a8a88d56bbe935e7a899248`.
 - The 8 distributed game files match the tested archive exactly.
-- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. The test covers the manager spending limit, an office request and the closed lists. Real-device play and long-term balance remain unverified.
+- The source build passed TypeScript, unit tests, matrix validation, production build and mobile Chromium smoke tests. Staffing policies let managers match the team to the work. Teams plan products and recommend promotion budgets. Project budgets have sliders and research time depends on the assigned researchers. Real-device play and long-term balance remain unverified.
