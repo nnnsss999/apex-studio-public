@@ -18,6 +18,6 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `773be9249137c894881269c85aa595397973e762`.
+- Source revision: `02a63dc17d41f2ff4cbead8b3d29ebe6106d3110`.
 - The 8 distributed game files come from a local build of this revision.
-- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. You can hire staff and change the office with only the price in cash. Real-device play and long-term balance remain unverified.
+- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. It adds 30 product types that research unlocks, names that change over time and types that fade out, a Show filter for editions on the Products page, and a launch promotion budget in each product and version in place of the separate promotion controls. Real-device play and long-term balance remain unverified.
