@@ -18,6 +18,6 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `1f89c67540037018e8a8b9fc45d0942ddb85fb2f`.
+- Source revision: `dcd0b63289c161a2bf76b9bab7a7dd907d83d0bd`.
 - The 8 distributed game files come from a local build of this revision.
-- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. A version card lists only the roles that are missing. Real-device play and long-term balance remain unverified.
+- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. The monthly revenue shares the top line with the product name. Real-device play and long-term balance remain unverified.
