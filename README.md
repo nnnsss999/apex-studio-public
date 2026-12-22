@@ -18,6 +18,6 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `e3726ffb8a1a5194270b14cf8f8d75755d6dcd1e`.
+- Source revision: `3608a69dec8e5d40944f9b6a30e489c5d0974966`.
 - The 8 distributed game files come from a local build of this revision.
-- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Fast versions, New release from v5, and a bottom-line forecast with an invest verdict. Real-device play and long-term balance remain unverified.
+- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Moonshots for every product type, short next moves, decisions for the player, own product teams and shorter product cards. Real-device play and long-term balance remain unverified.
