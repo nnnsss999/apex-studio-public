@@ -18,6 +18,6 @@ See [third-party software notices](THIRD-PARTY-NOTICES.md). Publication does not
 
 ## Build provenance
 
-- Source revision: `ed81063588dbdfd1f9a810abd1c3864ed5d9adf9`.
+- Source revision: `4299595cb837892a3b8182efa8ae24b6524d91e2`.
 - The 8 distributed game files come from a local build of this revision.
-- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Adds auto-stabilize and manager version budgets, and lowers the budget advice. Real-device play and long-term balance remain unverified.
+- The type check, unit tests, matrix validation, production build and mobile Chromium smoke test passed locally. The hosted checks run after this release. Adds product growth, a minimum audience and an auto-stabilize level. Real-device play and long-term balance remain unverified.
